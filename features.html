@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - Octomus</title>
+    <meta name="description" content="Explore Octomus's powerful features">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="gradient-sphere sphere-1"></div>
+    <div class="gradient-sphere sphere-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Octomus Logo" class="logo-img"> Octomus
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="features.html">Features</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="industries.html">Industries</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-auth">
+                    <a href="signin.html" class="btn-text">Sign In</a>
+                    <a href="contact.html" class="btn btn-primary">Request Demo</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" style="min-height: 60vh;">
+            <div class="container hero-content">
+                <h1 class="hero-title"><span class="reveal-text">Platform</span> <span class="gradient-text reveal-text">Features</span></h1>
+                <p class="hero-subtitle">Discover the tools that power the future of collaboration.</p>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <div class="features-grid">
+                    <!-- Card 1 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h3>Algorithmic Intelligence</h3>
+                        <p>Go beyond basic automation. Octomus uses game theory and mathematical models to optimize agent collaboration.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i> Mathematical study of optimizing agents</li>
+                            <li><i class="fa-solid fa-check"></i> Models of conflict and cooperation</li>
+                            <li><i class="fa-solid fa-check"></i> Intelligent rational decision-makers</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3>Autonomous Management</h3>
+                        <p>The platform manages trivial tasks, reduces errors and risks, and monitors vast amounts of data.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i> Abolishes trivial tasks</li>
+                            <li><i class="fa-solid fa-check"></i> Monitors vast amount of data</li>
+                            <li><i class="fa-solid fa-check"></i> Employees produce, not perform</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="feature-card glass-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-asterisk"></i>
+                        </div>
+                        <h3>Unified Ecosystem</h3>
+                        <p>Bring your entire workflow into one intelligent ecosystem—from real-time communication to file storage.</p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check"></i> Connected virtual eco platform</li>
+                            <li><i class="fa-solid fa-check"></i> Smart project planning/executing</li>
+                            <li><i class="fa-solid fa-check"></i> Real-time synchronization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container" style="text-align: center; color: var(--text-muted);">
+            <p>&copy; 2026 Octomus. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

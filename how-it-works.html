@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works - Octomus</title>
+    <meta name="description" content="See how Octomus transforms your workflow">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="gradient-sphere sphere-1"></div>
+    <div class="gradient-sphere sphere-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Octomus Logo" class="logo-img"> Octomus
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="features.html">Features</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="industries.html">Industries</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-auth">
+                    <a href="signin.html" class="btn-text">Sign In</a>
+                    <a href="contact.html" class="btn btn-primary">Request Demo</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" style="min-height: 50vh;">
+            <div class="container hero-content">
+                <h1 class="hero-title">How It <span class="gradient-text">Works</span></h1>
+                <p class="hero-subtitle">Your journey to autonomous collaboration in three simple steps.</p>
+            </div>
+        </section>
+
+        <section class="process-section">
+            <div class="container">
+                <!-- Step 1 -->
+                <div class="process-step">
+                    <div class="step-content">
+                        <div class="process-number">01</div>
+                        <h3>Seamless Integration</h3>
+                        <p>Connect Octomus to your existing stack. Whether it's Slack, Jira, GitHub, or custom ERPs, our platform integrates instantly without disrupting your current workflow. Our AI begins analyzing patterns immediately.</p>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fa-solid fa-plug"></i>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="process-step">
+                    <div class="step-content">
+                        <div class="process-number">02</div>
+                        <h3>Intelligent Optimization</h3>
+                        <p>Within 24 hours, Octomus identifies bottlenecks and inefficiencies. It proposes optimized workflows and begins automating routine administrative tasks, from scheduling to file organization.</p>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-step">
+                    <div class="step-content">
+                        <div class="process-number">03</div>
+                        <h3>Autonomous Execution</h3>
+                        <p>Set your high-level goals and watch as Octomus takes the wheel. The platform autonomously manages project lifecycles, resource allocation, and cross-team communication, alerting you only when strategic decisions are needed.</p>
+                    </div>
+                    <div class="step-visual">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container" style="text-align: center; color: var(--text-muted);">
+            <p>&copy; 2026 Octomus. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

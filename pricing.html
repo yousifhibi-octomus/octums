@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Octomus</title>
+    <meta name="description" content="Transparent pricing plans">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="gradient-sphere sphere-1"></div>
+    <div class="gradient-sphere sphere-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Octomus Logo" class="logo-img"> Octomus
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="features.html">Features</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="industries.html">Industries</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="nav-auth">
+                    <a href="signin.html" class="btn-text">Sign In</a>
+                    <a href="contact.html" class="btn btn-primary">Request Demo</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" style="min-height: 50vh;">
+            <div class="container hero-content">
+                <h1 class="hero-title">Transparent <span class="gradient-text">Pricing</span></h1>
+                <p class="hero-subtitle">Choose the plan that fits your collaboration needs.</p>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <div class="pricing-grid">
+                    <!-- Free Plan -->
+                    <div class="pricing-card glass-card">
+                        <h3>Starter</h3>
+                        <div class="price">Free</div>
+                        <p>Perfect for small teams getting started.</p>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> Basic Collaboration</li>
+                            <li><i class="fa-solid fa-check"></i> Analysis up to 5 projects</li>
+                            <li><i class="fa-solid fa-check"></i> Community Support</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary full-width">Get Started</a>
+                    </div>
+                    
+                    <!-- Pro Plan -->
+                    <div class="pricing-card glass-card featured">
+                        <div class="badge">Most Popular</div>
+                        <h3>Professional</h3>
+                        <div class="price">$49<span>/mo</span></div>
+                        <p>For growing organizations needing full autonomy.</p>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> Advanced AI Management</li>
+                            <li><i class="fa-solid fa-check"></i> Unlimited Projects</li>
+                            <li><i class="fa-solid fa-check"></i> Priority Support</li>
+                            <li><i class="fa-solid fa-check"></i> Custom Integrations</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary full-width">Start Free Trial</a>
+                    </div>
+
+                     <!-- Enterprise Plan -->
+                    <div class="pricing-card glass-card">
+                        <h3>Enterprise</h3>
+                        <div class="price">Custom</div>
+                        <p>Tailored solutions for large-scale operations.</p>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> Dedicated Success Manager</li>
+                            <li><i class="fa-solid fa-check"></i> On-premise Deployment</li>
+                            <li><i class="fa-solid fa-check"></i> 24/7 Phone Support</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-secondary full-width">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container" style="text-align: center; color: var(--text-muted);">
+            <p>&copy; 2026 Octomus. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

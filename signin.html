@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Octomus</title>
+    <meta name="description" content="Sign in to your Octomus account">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="gradient-sphere sphere-1"></div>
+    <div class="gradient-sphere sphere-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Octomus Logo" class="logo-img"> Octomus
+            </a>
+             <a href="index.html" class="btn-text">Back to Home</a>
+        </div>
+    </nav>
+
+    <main style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding-top: 80px;">
+        <div class="container container-narrow">
+            <div class="glass-card" style="max-width: 400px; margin: 0 auto; text-align: center;">
+                <h2 style="margin-bottom: 2rem;">Welcome Back</h2>
+                <form action="#" style="display: flex; flex-direction: column; gap: 1.5rem; text-align: left;">
+                    <div>
+                        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-muted);">Email</label>
+                        <input type="email" style="width: 100%; padding: 1rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;" placeholder="name@company.com">
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 0.5rem; color: var(--text-muted);">Password</label>
+                        <input type="password" style="width: 100%; padding: 1rem; border-radius: 8px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.05); color: white;" placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Sign In</button>
+                    <p style="text-align: center; color: var(--text-muted); font-size: 0.9rem;">Don't have an account? <a href="contact.html" style="color: var(--primary-color);">Contact Sales</a></p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
